@@ -186,3 +186,7 @@ github.com/xiaobing0222/Douban-Movie-Review-Dataset.
 
 项目内部的技术细节（阈值取值、公式设计、参数依据）见 `docs/methodology.md`，
 本文档对其做了重述而非复制。
+
+## 使用手册
+
+详细运行方式与环境配置请见 [使用手册](docs/usage.md)。
