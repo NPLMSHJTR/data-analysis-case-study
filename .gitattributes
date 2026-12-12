@@ -1,0 +1,2 @@
+data/raw/html_snapshots/*.html linguist-vendored
+data/external/** linguist-vendored
